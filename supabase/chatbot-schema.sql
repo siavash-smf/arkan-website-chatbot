@@ -81,7 +81,7 @@ create table if not exists arkan.model_config (
   max_tokens        int  not null default 2000,
   top_p             real not null default 1.0,
   fallback_provider text,
-  fallback_model    text default 'google/gemini-2.5-flash',
+  fallback_model    text default 'google/gemini-3.8-flash',
   schedule          jsonb,
   updated_at        timestamptz not null default now()
 );
@@ -181,7 +181,7 @@ select 'cohere', 'embed-multilingual-v3.0', 1024
 where not exists (select 1 from arkan.embedding_config);
 
 insert into arkan.model_config (channel, active_model, fallback_model)
-select 'web', 'google/gemini-3.5-flash', 'google/gemini-2.5-flash'
+select 'web', 'google/gemini-3.5-flash', 'google/gemini-3.8-flash'
 where not exists (select 1 from arkan.model_config where channel = 'web');
 
 insert into arkan.prompt_versions (content, persona, is_active, created_by)

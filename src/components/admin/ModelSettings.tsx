@@ -11,7 +11,7 @@ const MODEL_GROUPS: { provider: string; models: { slug: string; label: string }[
     models: [
       { slug: "google/gemini-3.5-flash", label: "Gemini 3.5 Flash" },
       { slug: "google/gemini-3.1-flash-lite", label: "Gemini 3.1 Flash Lite" },
-      { slug: "google/gemini-2.5-flash", label: "Gemini 2.5 Flash" },
+      { slug: "google/gemini-3.8-flash", label: "Gemini 3.8 Flash" },
     ],
   },
   {

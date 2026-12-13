@@ -9,6 +9,8 @@ import { getSupabaseAdmin } from "@/lib/supabase";
 // قیمت تقریبی هر مدل (دلار به ازای هر ۱ میلیون توکن) — صرفاً برای تخمین هزینه
 const PRICES: Record<string, { in: number; out: number }> = {
   "google/gemini-3.5-flash": { in: 0.3, out: 2.5 },
+  "google/gemini-3.8-flash": { in: 0.825, out: 4.125 },
+  // google/gemini-2.5-flash دیگر در OpenRouter نیست (آذر ۱۴۰۵)؛ ردیفش برای آمار گفتگوهای قدیمی می‌ماند.
   "google/gemini-2.5-flash": { in: 0.3, out: 2.5 },
   "google/gemini-3.1-flash-lite": { in: 0.1, out: 0.4 },
   "anthropic/claude-haiku-4.5": { in: 1.0, out: 5.0 },

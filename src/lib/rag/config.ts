@@ -47,7 +47,7 @@ export const DEFAULT_MODEL_CONFIG: ModelConfig = {
   temperature: 0.4,
   max_tokens: 2000,
   top_p: 1,
-  fallback_model: "google/gemini-2.5-flash",
+  fallback_model: "google/gemini-3.8-flash",
 };
 
 // پرسونای پیش‌فرض (همتای ردیف seed در chatbot-schema.sql)

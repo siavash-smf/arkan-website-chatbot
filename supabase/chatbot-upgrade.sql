@@ -18,12 +18,21 @@ update arkan.model_config set max_tokens = 2000 where max_tokens < 2000;
 -- چت‌بات با channel واقعی کوئری می‌زند؛ بدون این ردیف‌ها ویجت و تلگرام
 -- به مقادیر هاردکد کد می‌افتادند و تنظیمات پنل روی‌شان اثری نداشت.
 insert into arkan.model_config (channel, active_model, fallback_model, max_tokens)
-select 'widget', 'google/gemini-3.5-flash', 'google/gemini-2.5-flash', 2000
+select 'widget', 'google/gemini-3.5-flash', 'google/gemini-3.8-flash', 2000
 where not exists (select 1 from arkan.model_config where channel = 'widget');
 
 insert into arkan.model_config (channel, active_model, fallback_model, max_tokens)
-select 'telegram', 'google/gemini-3.5-flash', 'google/gemini-2.5-flash', 2000
+select 'telegram', 'google/gemini-3.5-flash', 'google/gemini-3.8-flash', 2000
 where not exists (select 1 from arkan.model_config where channel = 'telegram');
+
+-- ── ۲ب) مدل پشتیبان حذف‌شده (آذر ۱۴۰۵) ──────────────────────────
+-- google/gemini-2.5-flash از OpenRouter برداشته شد. fallback_model هم مدل پشتیبان
+-- چت است و هم مدل خلاصه‌ی گفتگو (summarize.ts)؛ با مدل حذف‌شده هر دو خطا می‌دهند.
+-- دوباره‌اجراپذیر است.
+alter table arkan.model_config alter column fallback_model set default 'google/gemini-3.8-flash';
+update arkan.model_config
+set fallback_model = 'google/gemini-3.8-flash'
+where fallback_model = 'google/gemini-2.5-flash';
 
 -- ── ۳) سؤال‌های پیشنهادی ویجت ────────────────────────────────────
 alter table arkan.widget_config
