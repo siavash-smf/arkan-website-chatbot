@@ -16,9 +16,9 @@ const jsonLd = {
   alternateName: "Arkan — Business Strategy & Growth Advisory",
   description:
     "مشاور استراتژی و رشد کسب‌وکار؛ از استراتژی تا اجرا کنار کسب‌وکارهای کوچک و متوسط.",
-  url: "https://arkan.co",
-  email: "info@arkan.co",
-  telephone: "+98-21-88000000",
+  url: "https://arkan.example",
+  email: "info@arkan.example",
+  telephone: "+98-21-00000000",
   foundingDate: "2017",
   areaServed: "IR",
   address: {

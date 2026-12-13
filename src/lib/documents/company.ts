@@ -11,9 +11,9 @@ export const ARKAN = {
   repName: "بابک آریان‌فر",
   repTitle: "بنیان‌گذار و مدیرعامل",
   city: "تهران",
-  phone: "۰۲۱-۸۸۰۰۰۰۰۰",
-  email: "info@arkan.co",
-  website: "arkan.co",
+  phone: "۰۲۱-۰۰۰۰۰۰۰۰",
+  email: "info@arkan.example",
+  website: "arkan.example",
 } as const;
 
 /** پالت سند (از برند گاید): کاغذ سفید، متن مرکبی، سرتیترها سبز کاج، خطوط تأکید برنجی.

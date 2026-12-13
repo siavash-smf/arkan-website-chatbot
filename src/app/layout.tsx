@@ -28,7 +28,7 @@ const vazirmatn = localFont({
   preload: true,
 });
 
-const SITE_URL = "https://arkan.co";
+const SITE_URL = "https://arkan.example";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

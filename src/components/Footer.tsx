@@ -52,21 +52,21 @@ export default function Footer() {
             <ul className="space-y-3.5 text-[0.95rem] text-bone/80">
               <li>
                 <a
-                  href="mailto:info@arkan.co"
+                  href="mailto:info@arkan.example"
                   className="flex items-center gap-3 transition-colors hover:text-brass"
                   dir="ltr"
                 >
                   <IconMail width={20} height={20} className="shrink-0 text-brass" />
-                  <span>info@arkan.co</span>
+                  <span>info@arkan.example</span>
                 </a>
               </li>
               <li>
                 <a
-                  href="tel:+982188000000"
+                  href="tel:+982100000000"
                   className="flex items-center gap-3 transition-colors hover:text-brass"
                 >
                   <IconPhone width={20} height={20} className="shrink-0 text-brass" />
-                  <span dir="ltr">{toFa("۰۲۱-۸۸۰۰۰۰۰۰")}</span>
+                  <span dir="ltr">{toFa("۰۲۱-۰۰۰۰۰۰۰۰")}</span>
                 </a>
               </li>
               <li className="flex items-center gap-3">

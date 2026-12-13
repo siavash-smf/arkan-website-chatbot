@@ -67,8 +67,8 @@ export async function submitLead(input: LeadInput): Promise<SubmitResult> {
   //         "Content-Type": "application/json",
   //       },
   //       body: JSON.stringify({
-  //         from: "آرکان <noreply@arkan.co>",
-  //         to: "info@arkan.co",
+  //         from: "آرکان <noreply@arkan.example>",
+  //         to: "info@arkan.example",
   //         subject: `درخواست مشاوره‌ی جدید — ${row.business_name}`,
   //         text: `${row.full_name} (${row.phone})\nچالش: ${row.challenge}`,
   //       }),
